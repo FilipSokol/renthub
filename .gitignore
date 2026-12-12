@@ -1,0 +1,14 @@
+# Prywatny kurs: osobne repozytorium (renthub-kurs), nie trafia do tego publicznego repo.
+# Gdy start.spring.io nadpisze ten plik, dopisz tę linię z powrotem
+# (.git/info/exclude też ją ma, lokalnie).
+docs/kurs/
+
+# Sekrety lokalne
+.env
+.env.*
+!.env.example
+
+# System
+.DS_Store
+
+# Resztę (Gradle, IntelliJ, build/) dopisze start.spring.io przy generowaniu projektu.
