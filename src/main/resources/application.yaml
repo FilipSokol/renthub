@@ -7,4 +7,9 @@ server:
 management:
   endpoints.web.exposure.include: health,info
 renthub:
+  reservation:
+    max-days: 30
+    pending-ttl: 24h
+    long-rental-min-days: 7
+    long-rental-discount-percent: 10
   support-email: support@renthub.local
