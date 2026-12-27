@@ -1,5 +1,0 @@
-services:
-  postgres:
-    image: pgvector/pgvector:<tag>
-    labels:
-      org.springframework.boot.service-connection: postgres
