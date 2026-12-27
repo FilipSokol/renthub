@@ -1,0 +1,10 @@
+spring:
+  application.name: renthub
+#  jpa.open-in-view: false            # od etapu 04, ale wyłącz od razu (wyjaśnienie w 04)
+#  threads.virtual.enabled: true      # wątki wirtualne (JDK 21+): tani wątek na żądanie
+server:
+  shutdown: graceful
+management:
+  endpoints.web.exposure.include: health,info
+renthub:
+  support-email: support@renthub.local

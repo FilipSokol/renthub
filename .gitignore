@@ -12,3 +12,5 @@ docs/kurs/
 .DS_Store
 
 # Resztę (Gradle, IntelliJ, build/) dopisze start.spring.io przy generowaniu projektu.
+target/
+.idea/
